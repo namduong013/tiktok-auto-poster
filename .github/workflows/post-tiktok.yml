@@ -20,6 +20,10 @@ on:
         description: 'Gửi lại kể cả khi ngày đó đã có trong posted_log.json (true/false)'
         required: false
         default: 'false'
+      auth_code:
+        description: 'Mã OAuth code một lần từ callback.html (chỉ điền lần đầu để tạo token_vault.json)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -59,6 +63,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_AUTH_CODE: ${{ inputs.auth_code }}
           IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL }}
           USE_FOLDER_TOPIC_AS_TITLE: ${{ vars.USE_FOLDER_TOPIC_AS_TITLE || 'true' }}
           GITHUB_REPOSITORY: ${{ github.repository }}

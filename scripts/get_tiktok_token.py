@@ -46,7 +46,6 @@ def main() -> None:
     default_redirect = "https://namduong013.github.io/tiktok-auto-poster/callback.html"
     redirect_uri = input(f"3. Redirect URI [{default_redirect}]: ").strip() or default_redirect
 
-    verifier, challenge = generate_pkce()
     state = secrets.token_hex(8)
 
     params = {
@@ -55,8 +54,6 @@ def main() -> None:
         "response_type": "code",
         "redirect_uri": redirect_uri,
         "state": state,
-        "code_challenge": challenge,
-        "code_challenge_method": "S256",
     }
     auth_url = f"{TIKTOK_AUTH_URL}?{urllib.parse.urlencode(params)}"
 
@@ -80,7 +77,6 @@ def main() -> None:
             "code": code,
             "grant_type": "authorization_code",
             "redirect_uri": redirect_uri,
-            "code_verifier": verifier,
         }
     ).encode("utf-8")
 

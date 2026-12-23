@@ -269,11 +269,55 @@ def save_rotated_refresh_token(client_secret: str, seed_refresh_token: str, new_
 
 
 def get_valid_access_token() -> str:
-    """Lấy access_token hợp lệ bằng cách refresh từ TIKTOK_REFRESH_TOKEN (hoặc dùng thẳng TIKTOK_ACCESS_TOKEN)."""
+    """Lấy access_token hợp lệ bằng mã ủy quyền lần đầu (TIKTOK_AUTH_CODE), hoặc refresh từ token_vault / TIKTOK_REFRESH_TOKEN."""
     client_key = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
     client_secret = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
     seed_refresh = os.environ.get("TIKTOK_REFRESH_TOKEN", "").strip()
     direct_access = os.environ.get("TIKTOK_ACCESS_TOKEN", "").strip()
+    auth_code = os.environ.get("TIKTOK_AUTH_CODE", "").strip()
+
+    if auth_code and client_key and client_secret:
+        if auth_code.startswith("http://") or auth_code.startswith("https://"):
+            qs = urllib.parse.parse_qs(urllib.parse.urlparse(auth_code).query)
+            auth_code = (qs.get("code") or [auth_code])[0]
+        auth_code = urllib.parse.unquote(auth_code.strip())
+        redirect_uri = (
+            os.environ.get("TIKTOK_REDIRECT_URI", "").strip()
+            or f"{build_image_base_url()}/callback.html"
+        )
+        form = urllib.parse.urlencode(
+            {
+                "client_key": client_key,
+                "client_secret": client_secret,
+                "code": auth_code,
+                "grant_type": "authorization_code",
+                "redirect_uri": redirect_uri,
+            }
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            TIKTOK_OAUTH_URL,
+            data=form,
+            method="POST",
+            headers={
+                "Content-Type": "application/x-www-form-urlencoded",
+                "Cache-Control": "no-cache",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                token_data = json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="replace")
+            raise RuntimeError(f"TikTok OAuth code exchange lỗi HTTP {e.code}: {body}") from e
+
+        access_token = token_data.get("access_token", "").strip()
+        new_refresh = token_data.get("refresh_token", "").strip()
+        if not access_token:
+            raise RuntimeError(f"Đổi mã OAuth không nhận được access_token: {token_data}")
+        if new_refresh:
+            save_rotated_refresh_token(client_secret, seed_refresh, new_refresh)
+            print("[OAUTH] Đã đổi mã ủy quyền lần đầu & mã hóa Refresh Token (365 ngày) vào token_vault.json!")
+        return access_token
 
     if client_key and client_secret and (seed_refresh or TOKEN_VAULT.exists()):
         refresh_token = load_latest_refresh_token(client_secret, seed_refresh)
