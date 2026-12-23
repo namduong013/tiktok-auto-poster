@@ -1,11 +1,11 @@
-name: Daily Send Photos to TikTok Draft (20:15 VN)
+name: Daily Send Photos to TikTok Draft (08:30 VN)
 
 on:
   schedule:
-    # 20:15 giờ Việt Nam (UTC+7) = 13:15 UTC
-    - cron: '15 13 * * *'
-    # 20:42 giờ Việt Nam (UTC+7) = 13:42 UTC (lưới chạy bù nếu GitHub trễ; posted_log.json tự chống gửi trùng)
-    - cron: '42 13 * * *'
+    # 08:30 sáng giờ Việt Nam (UTC+7) = 01:30 UTC
+    - cron: '30 1 * * *'
+    # 08:52 sáng giờ Việt Nam (UTC+7) = 01:52 UTC (lưới chạy bù nếu GitHub trễ; posted_log.json tự chống gửi trùng)
+    - cron: '52 1 * * *'
   workflow_dispatch:
     inputs:
       date:

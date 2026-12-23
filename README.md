@@ -1,6 +1,6 @@
 # TikTok Auto-Poster (OnVisa Marketing — Inbox Draft / Cách A)
 
-Repo tự động chọn **đúng thư mục ngày** theo giờ Việt Nam (`UTC+7`) — ví dụ hôm nay ngày 23/12 sẽ tìm thư mục bắt đầu bằng `23dec` hoặc `23DEC` (tự động bỏ qua phần chữ chủ đề phía sau) — lấy **toàn bộ hình ảnh trong thư mục ngày đó theo đúng thứ tự slide `1 → N`** và đẩy sang **Hộp thư nháp TikTok (Inbox Draft)** lúc **20:15 tối hàng ngày** bằng **GitHub Actions**.
+Repo tự động chọn **đúng thư mục ngày** theo giờ Việt Nam (`UTC+7`) — ví dụ hôm nay ngày 23/12 sẽ tìm thư mục bắt đầu bằng `23dec` hoặc `23DEC` (tự động bỏ qua phần chữ chủ đề phía sau) — lấy **toàn bộ hình ảnh trong thư mục ngày đó theo đúng thứ tự slide `1 → N`** và đẩy sang **Hộp thư nháp TikTok (Inbox Draft)** lúc **08:30 sáng hàng ngày** bằng **GitHub Actions**.
 
 Sau khi GitHub Actions đẩy xong, điện thoại của bạn nhận thông báo trong **App TikTok → Hộp thư (Inbox)** → bạn chỉ cần bấm vào bản nháp, chọn nhạc trending và bấm **Đăng** (3–5 giây).
 
@@ -10,7 +10,7 @@ Sau khi GitHub Actions đẩy xong, điện thoại của bạn nhận thông b�
 
 ```text
 tiktok-auto-poster/
-├── .github/workflows/post-tiktok.yml   # Lịch chạy tự động 20:15 VN hàng ngày (+ 20:42 chạy bù)
+├── .github/workflows/post-tiktok.yml   # Lịch chạy tự động 08:30 VN hàng ngày (+ 08:52 chạy bù)
 ├── scripts/
 │   ├── post_to_tiktok.py               # Khớp thư mục ngày, gia hạn OAuth & đẩy toàn bộ ảnh sang TikTok
 │   ├── sync_media.py                   # Đồng bộ thư mục ngày (23dec...) & chuyển PNG -> JPG chuẩn TikTok
@@ -97,7 +97,7 @@ tiktok-auto-poster/
 
 ### Bước 4: Test thử ngay trên GitHub Actions
 
-- Vào tab **Actions** → chọn **Daily Send Photos to TikTok Draft (20:15 VN)** → bấm **Run workflow**:
+- Vào tab **Actions** → chọn **Daily Send Photos to TikTok Draft (08:30 VN)** → bấm **Run workflow**:
   - Test không gửi thật: điền `date = 23dec`, `dry_run = true`.
   - Test đẩy thật về điện thoại ngay lập tức: điền `date = 23dec`, `dry_run = false`.
 - Mở app **TikTok** trên điện thoại → vào tab **Hộp thư (Inbox)** → mở thông báo bản nháp mới chứa đủ 5 tấm hình của ngày `23dec`, chọn nhạc và bấm **Đăng**!
@@ -112,4 +112,4 @@ tiktok-auto-poster/
 ## Đổi giờ đẩy nháp hàng ngày
 
 Mở `.github/workflows/post-tiktok.yml` và chỉnh dòng `cron` (giờ UTC = giờ Việt Nam trừ đi 7 tiếng):
-- Hiện tại: `'15 13 * * *'` = **20:15 tối giờ Việt Nam** (kèm mốc dự phòng `'42 13 * * *'` = 20:42 tối, tự bỏ qua nếu 20:15 đã gửi thành công).
+- Hiện tại: `'30 1 * * *'` = **08:30 sáng giờ Việt Nam** (kèm mốc dự phòng `'52 1 * * *'` = 08:52 sáng, tự bỏ qua nếu 08:30 đã gửi thành công).
