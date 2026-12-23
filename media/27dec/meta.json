@@ -1,0 +1,65 @@
+{
+  "date_key": "27dec",
+  "source_folder": "27dec Có người thân ở Mỹ  Nên khai thật hay giấu khi xin visa",
+  "topic": "Có người thân ở Mỹ  Nên khai thật hay giấu khi xin visa",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT21_Anh_1.png",
+      "size_bytes": 131608
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT21_Anh_2.png",
+      "size_bytes": 140704
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT21_Anh_3.png",
+      "size_bytes": 180028
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT21_Anh_4.png",
+      "size_bytes": 140855
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT21_Anh_5.png",
+      "size_bytes": 109352
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT21_Anh_1.png",
+      "size": 776934,
+      "mtime_ns": 1797850286244000000
+    },
+    {
+      "name": "STT21_Anh_2.png",
+      "size": 930363,
+      "mtime_ns": 1797850287427000000
+    },
+    {
+      "name": "STT21_Anh_3.png",
+      "size": 1044573,
+      "mtime_ns": 1797850288857000000
+    },
+    {
+      "name": "STT21_Anh_4.png",
+      "size": 897449,
+      "mtime_ns": 1797850288366000000
+    },
+    {
+      "name": "STT21_Anh_5.png",
+      "size": 708011,
+      "mtime_ns": 1797850288097000000
+    }
+  ]
+}

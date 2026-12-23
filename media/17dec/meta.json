@@ -1,0 +1,65 @@
+{
+  "date_key": "17dec",
+  "source_folder": "17dec",
+  "topic": "",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "1Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size_bytes": 818481
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "2Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size_bytes": 594785
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "3Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size_bytes": 562135
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "4Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size_bytes": 695859
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "5Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size_bytes": 767233
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "1Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size": 7643226,
+      "mtime_ns": 1797318916364000000
+    },
+    {
+      "name": "2Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size": 6541865,
+      "mtime_ns": 1797318921734000000
+    },
+    {
+      "name": "3Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size": 6291692,
+      "mtime_ns": 1797318929654000000
+    },
+    {
+      "name": "4Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size": 7048143,
+      "mtime_ns": 1797318939274000000
+    },
+    {
+      "name": "5Gemini_Generated_Image_9tpq269tpq269tpq.png",
+      "size": 7314871,
+      "mtime_ns": 1797318947904000000
+    }
+  ]
+}

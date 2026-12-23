@@ -1,0 +1,65 @@
+{
+  "date_key": "24dec",
+  "source_folder": "24dec Xin visa Úc có cần mua vé máy bay & đặt khách sạn trước không",
+  "topic": "Xin visa Úc có cần mua vé máy bay & đặt khách sạn trước không",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT18_Anh_1.png",
+      "size_bytes": 139738
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT18_Anh_2.png",
+      "size_bytes": 161068
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT18_Anh_3.png",
+      "size_bytes": 156402
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT18_Anh_4.png",
+      "size_bytes": 139908
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT18_Anh_5.png",
+      "size_bytes": 130817
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT18_Anh_1.png",
+      "size": 814429,
+      "mtime_ns": 1797850165261000000
+    },
+    {
+      "name": "STT18_Anh_2.png",
+      "size": 1012471,
+      "mtime_ns": 1797850166435000000
+    },
+    {
+      "name": "STT18_Anh_3.png",
+      "size": 945972,
+      "mtime_ns": 1797850165909000000
+    },
+    {
+      "name": "STT18_Anh_4.png",
+      "size": 888664,
+      "mtime_ns": 1797850166319000000
+    },
+    {
+      "name": "STT18_Anh_5.png",
+      "size": 815596,
+      "mtime_ns": 1797850165537000000
+    }
+  ]
+}

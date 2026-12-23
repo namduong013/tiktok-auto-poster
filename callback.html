@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TikTok OAuth Callback — OnVisa</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #042729; }
+    .box { background: #f3f4f6; padding: 16px; border-radius: 8px; word-break: break-all; font-family: monospace; margin: 16px 0; }
+    button { background: #FF4800; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Đã nhận mã ủy quyền TikTok!</h1>
+  <p>Hãy bấm nút bên dưới để copy mã <strong>Authorization Code</strong> và dán vào cửa sổ chạy lệnh <code>python scripts/get_tiktok_token.py</code> trên máy tính của bạn:</p>
+  <div id="code-box" class="box">Đang đọc mã từ URL...</div>
+  <button id="copy-btn" type="button">Copy mã Code</button>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    const err = params.get("error_description") || params.get("error");
+    const box = document.getElementById("code-box");
+    const btn = document.getElementById("copy-btn");
+    if (code) {
+      box.textContent = code;
+      btn.addEventListener("click", async () => {
+        await navigator.clipboard.writeText(code);
+        btn.textContent = "Đã Copy!";
+      });
+    } else if (err) {
+      box.textContent = "Lỗi từ TikTok: " + err;
+      btn.style.display = "none";
+    } else {
+      box.textContent = "Không tìm thấy tham số ?code= trên URL.";
+      btn.style.display = "none";
+    }
+  </script>
+</body>
+</html>

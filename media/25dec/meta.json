@@ -1,0 +1,65 @@
+{
+  "date_key": "25dec",
+  "source_folder": "25dec Lấy dấu vân tay (Biometrics) visa Canada ở đâu và có thời hạn bao lâu",
+  "topic": "Lấy dấu vân tay (Biometrics) visa Canada ở đâu và có thời hạn bao lâu",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT19_Anh_1.png",
+      "size_bytes": 133319
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT19_Anh_2.png",
+      "size_bytes": 148473
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT19_Anh_3.png",
+      "size_bytes": 136593
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT19_Anh_4.png",
+      "size_bytes": 141474
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT19_Anh_5.png",
+      "size_bytes": 123400
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT19_Anh_1.png",
+      "size": 848016,
+      "mtime_ns": 1797850214952000000
+    },
+    {
+      "name": "STT19_Anh_2.png",
+      "size": 930815,
+      "mtime_ns": 1797850216292000000
+    },
+    {
+      "name": "STT19_Anh_3.png",
+      "size": 850263,
+      "mtime_ns": 1797850216622000000
+    },
+    {
+      "name": "STT19_Anh_4.png",
+      "size": 865926,
+      "mtime_ns": 1797850215413000000
+    },
+    {
+      "name": "STT19_Anh_5.png",
+      "size": 750650,
+      "mtime_ns": 1797850215212000000
+    }
+  ]
+}

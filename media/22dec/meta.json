@@ -1,0 +1,65 @@
+{
+  "date_key": "22dec",
+  "source_folder": "22dec Visa Anh 6 tháng vs 2 năm  Nên xin loại nào",
+  "topic": "Visa Anh 6 tháng vs 2 năm  Nên xin loại nào",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT16_Anh_1.png",
+      "size_bytes": 128684
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT16_Anh_2.png",
+      "size_bytes": 151996
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT16_Anh_3.png",
+      "size_bytes": 147942
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT16_Anh_4.png",
+      "size_bytes": 138453
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT16_Anh_5.png",
+      "size_bytes": 143501
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT16_Anh_1.png",
+      "size": 1279558,
+      "mtime_ns": 1797675372038000000
+    },
+    {
+      "name": "STT16_Anh_2.png",
+      "size": 1361796,
+      "mtime_ns": 1797675372286000000
+    },
+    {
+      "name": "STT16_Anh_3.png",
+      "size": 1338543,
+      "mtime_ns": 1797675373320000000
+    },
+    {
+      "name": "STT16_Anh_4.png",
+      "size": 1318450,
+      "mtime_ns": 1797675372722000000
+    },
+    {
+      "name": "STT16_Anh_5.png",
+      "size": 1364656,
+      "mtime_ns": 1797675373638000000
+    }
+  ]
+}

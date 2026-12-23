@@ -1,0 +1,65 @@
+{
+  "date_key": "28dec",
+  "source_folder": "28dec Visa Úc điện tử (eVisa) là gì  Có cần gửi hộ chiếu gốc không",
+  "topic": "Visa Úc điện tử (eVisa) là gì  Có cần gửi hộ chiếu gốc không",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT22_Anh_1.png",
+      "size_bytes": 156629
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT22_Anh_2.png",
+      "size_bytes": 136128
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT22_Anh_3.png",
+      "size_bytes": 140088
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT22_Anh_4.png",
+      "size_bytes": 136876
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT22_Anh_5.png",
+      "size_bytes": 119485
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT22_Anh_1.png",
+      "size": 902647,
+      "mtime_ns": 1797903870498000000
+    },
+    {
+      "name": "STT22_Anh_2.png",
+      "size": 875163,
+      "mtime_ns": 1797903874711000000
+    },
+    {
+      "name": "STT22_Anh_3.png",
+      "size": 841998,
+      "mtime_ns": 1797903879788000000
+    },
+    {
+      "name": "STT22_Anh_4.png",
+      "size": 854784,
+      "mtime_ns": 1797903884103000000
+    },
+    {
+      "name": "STT22_Anh_5.png",
+      "size": 738891,
+      "mtime_ns": 1797903888274000000
+    }
+  ]
+}

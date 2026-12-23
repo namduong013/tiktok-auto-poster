@@ -1,0 +1,65 @@
+{
+  "date_key": "14dec",
+  "source_folder": "14dec",
+  "topic": "",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "1.png",
+      "size_bytes": 738800
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "2.png",
+      "size_bytes": 713605
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "3.png",
+      "size_bytes": 607600
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "4.png",
+      "size_bytes": 655087
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "5.png",
+      "size_bytes": 709463
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "1.png",
+      "size": 7362900,
+      "mtime_ns": 1797212564771000000
+    },
+    {
+      "name": "2.png",
+      "size": 6959695,
+      "mtime_ns": 1797212569544000000
+    },
+    {
+      "name": "3.png",
+      "size": 6273746,
+      "mtime_ns": 1797212574066000000
+    },
+    {
+      "name": "4.png",
+      "size": 6759992,
+      "mtime_ns": 1797212577041000000
+    },
+    {
+      "name": "5.png",
+      "size": 6989209,
+      "mtime_ns": 1797212581618000000
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+posted_log.json.bak
+token_vault.json.bak

@@ -1,0 +1,65 @@
+{
+  "date_key": "23dec",
+  "source_folder": "23dec 5 câu hỏi phỏng vấn visa Mỹ gần như 100% bị hỏi",
+  "topic": "5 câu hỏi phỏng vấn visa Mỹ gần như 100% bị hỏi",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT17_Anh_1.png",
+      "size_bytes": 147424
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT17_Anh_2.png",
+      "size_bytes": 140187
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT17_Anh_3.png",
+      "size_bytes": 115086
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT17_Anh_4.png",
+      "size_bytes": 134267
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT17_Anh_5.png",
+      "size_bytes": 134974
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT17_Anh_1.png",
+      "size": 850739,
+      "mtime_ns": 1797850126008000000
+    },
+    {
+      "name": "STT17_Anh_2.png",
+      "size": 927123,
+      "mtime_ns": 1797850125077000000
+    },
+    {
+      "name": "STT17_Anh_3.png",
+      "size": 695593,
+      "mtime_ns": 1797850124547000000
+    },
+    {
+      "name": "STT17_Anh_4.png",
+      "size": 879426,
+      "mtime_ns": 1797850126004000000
+    },
+    {
+      "name": "STT17_Anh_5.png",
+      "size": 802000,
+      "mtime_ns": 1797850124680000000
+    }
+  ]
+}

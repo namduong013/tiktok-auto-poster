@@ -1,0 +1,65 @@
+{
+  "date_key": "16dec",
+  "source_folder": "16dec",
+  "topic": "",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không1.png",
+      "size_bytes": 765835
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không2.png",
+      "size_bytes": 633423
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không3.png",
+      "size_bytes": 568624
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không4.png",
+      "size_bytes": 697348
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không5.png",
+      "size_bytes": 743024
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không1.png",
+      "size": 7386776,
+      "mtime_ns": 1797299443613000000
+    },
+    {
+      "name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không2.png",
+      "size": 6607679,
+      "mtime_ns": 1797299446819000000
+    },
+    {
+      "name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không3.png",
+      "size": 6133539,
+      "mtime_ns": 1797299452901000000
+    },
+    {
+      "name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không4.png",
+      "size": 7061870,
+      "mtime_ns": 1797299456853000000
+    },
+    {
+      "name": "Độc thân, tuổi trẻ có dễ rớt visa Úc không5.png",
+      "size": 7280659,
+      "mtime_ns": 1797299460419000000
+    }
+  ]
+}

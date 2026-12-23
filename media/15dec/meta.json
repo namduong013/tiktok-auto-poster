@@ -1,0 +1,65 @@
+{
+  "date_key": "15dec",
+  "source_folder": "15dec",
+  "topic": "",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "Rớt visa Mỹ bao lâu thì nên nộp lại1.png",
+      "size_bytes": 679926
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "Rớt visa Mỹ bao lâu thì nên nộp lại2.png",
+      "size_bytes": 627069
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "Rớt visa Mỹ bao lâu thì nên nộp lại3.png",
+      "size_bytes": 660027
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "Rớt visa Mỹ bao lâu thì nên nộp lại4.png",
+      "size_bytes": 645927
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "Rớt visa Mỹ bao lâu thì nên nộp lại5.png",
+      "size_bytes": 779960
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "Rớt visa Mỹ bao lâu thì nên nộp lại1.png",
+      "size": 7110492,
+      "mtime_ns": 1797299280914000000
+    },
+    {
+      "name": "Rớt visa Mỹ bao lâu thì nên nộp lại2.png",
+      "size": 6619893,
+      "mtime_ns": 1797299289133000000
+    },
+    {
+      "name": "Rớt visa Mỹ bao lâu thì nên nộp lại3.png",
+      "size": 6515222,
+      "mtime_ns": 1797299296652000000
+    },
+    {
+      "name": "Rớt visa Mỹ bao lâu thì nên nộp lại4.png",
+      "size": 6647128,
+      "mtime_ns": 1797299303875000000
+    },
+    {
+      "name": "Rớt visa Mỹ bao lâu thì nên nộp lại5.png",
+      "size": 7406309,
+      "mtime_ns": 1797299307879000000
+    }
+  ]
+}

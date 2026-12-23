@@ -1,0 +1,65 @@
+{
+  "date_key": "26dec",
+  "source_folder": "26dec Xin visa Anh diện thăm thân cần người bảo lãnh chuẩn bị gì",
+  "topic": "Xin visa Anh diện thăm thân cần người bảo lãnh chuẩn bị gì",
+  "slide_count": 5,
+  "slides": [
+    {
+      "index": 1,
+      "slide": "slide_01.jpg",
+      "original_name": "STT20_Anh_1.png",
+      "size_bytes": 144249
+    },
+    {
+      "index": 2,
+      "slide": "slide_02.jpg",
+      "original_name": "STT20_Anh_2.png",
+      "size_bytes": 141769
+    },
+    {
+      "index": 3,
+      "slide": "slide_03.jpg",
+      "original_name": "STT20_Anh_3.png",
+      "size_bytes": 139051
+    },
+    {
+      "index": 4,
+      "slide": "slide_04.jpg",
+      "original_name": "STT20_Anh_4.png",
+      "size_bytes": 140459
+    },
+    {
+      "index": 5,
+      "slide": "slide_05.jpg",
+      "original_name": "STT20_Anh_5.png",
+      "size_bytes": 129136
+    }
+  ],
+  "source_signature": [
+    {
+      "name": "STT20_Anh_1.png",
+      "size": 878911,
+      "mtime_ns": 1797850259147000000
+    },
+    {
+      "name": "STT20_Anh_2.png",
+      "size": 938859,
+      "mtime_ns": 1797850259985000000
+    },
+    {
+      "name": "STT20_Anh_3.png",
+      "size": 853944,
+      "mtime_ns": 1797850259260000000
+    },
+    {
+      "name": "STT20_Anh_4.png",
+      "size": 876761,
+      "mtime_ns": 1797850259497000000
+    },
+    {
+      "name": "STT20_Anh_5.png",
+      "size": 760823,
+      "mtime_ns": 1797850259493000000
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+name: Daily Send Photos to TikTok Draft (20:15 VN)
+
+on:
+  schedule:
+    # 20:15 giờ Việt Nam (UTC+7) = 13:15 UTC
+    - cron: '15 13 * * *'
+    # 20:42 giờ Việt Nam (UTC+7) = 13:42 UTC (lưới chạy bù nếu GitHub trễ; posted_log.json tự chống gửi trùng)
+    - cron: '42 13 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Ngày cần gửi (vd: 23dec hoặc 2026-12-23; để trống = hôm nay theo giờ VN)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Chạy thử kiểm tra khớp thư mục & ảnh, không gọi TikTok API (true/false)'
+        required: false
+        default: 'true'
+      force_repost:
+        description: 'Gửi lại kể cả khi ngày đó đã có trong posted_log.json (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  send-tiktok-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies (Pillow & cryptography)
+        run: pip install --quiet Pillow cryptography
+
+      - name: Auto-normalize PNG folders uploaded directly via GitHub Web UI
+        run: |
+          python scripts/sync_media.py --normalize-in-place
+          if [ -n "$(git status --porcelain media/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add media/
+            git commit -m "chore: normalize uploaded PNG slides to JPG for TikTok API [skip ci]"
+            git push
+            echo "Đã push ảnh JPG chuẩn hóa lên nhánh main, chờ GitHub Pages cập nhật..."
+            sleep 25
+          fi
+
+      - name: Send today's folder photos to TikTok Inbox Draft
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL }}
+          USE_FOLDER_TOPIC_AS_TITLE: ${{ vars.USE_FOLDER_TOPIC_AS_TITLE || 'true' }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          TARGET_DATE: ${{ inputs.date }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          FORCE_REPOST: ${{ github.event_name == 'workflow_dispatch' && inputs.force_repost || 'false' }}
+        run: python scripts/post_to_tiktok.py
+
+      - name: Save posted_log.json & encrypted token_vault.json
+        if: always() && (github.event_name == 'schedule' || inputs.dry_run != 'true')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          FILES_TO_ADD=""
+          if [ -f posted_log.json ] && [ -n "$(git status --porcelain posted_log.json)" ]; then
+            FILES_TO_ADD="$FILES_TO_ADD posted_log.json"
+          fi
+          if [ -f token_vault.json ] && [ -n "$(git status --porcelain token_vault.json)" ]; then
+            FILES_TO_ADD="$FILES_TO_ADD token_vault.json"
+          fi
+          if [ -n "$FILES_TO_ADD" ]; then
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME:-main}"
+            git add $FILES_TO_ADD
+            git commit -m "chore: update TikTok draft log & token vault [skip ci]"
+            git push
+          else
+            echo "Không có thay đổi trong posted_log.json / token_vault.json."
+          fi
