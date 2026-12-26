@@ -47,6 +47,22 @@
       "tiktok_publish_id": "p_inbox_url~v2.7723032586587047949",
       "status": "SEND_TO_USER_INBOX",
       "sent_at_utc": "2026-12-25T00:31:00.087940+00:00"
+    },
+    "2026-12-26": {
+      "date_key": "26dec",
+      "folder": "26dec",
+      "topic": "Xin visa Anh diện thăm thân cần người bảo lãnh chuẩn bị gì",
+      "image_count": 5,
+      "images": [
+        "slide_01.jpg",
+        "slide_02.jpg",
+        "slide_03.jpg",
+        "slide_04.jpg",
+        "slide_05.jpg"
+      ],
+      "tiktok_publish_id": "p_inbox_url~v2.7723403576176838670",
+      "status": "SEND_TO_USER_INBOX",
+      "sent_at_utc": "2026-12-26T00:30:56.229563+00:00"
     }
   }
 }
